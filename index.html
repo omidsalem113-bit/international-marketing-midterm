@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>امید سالم | بازاریابی بین‌الملل</title>
+<meta name="description" content="Midterm assignment – International Marketing – Omid Salem">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;700&family=Source+Serif+4:wght@400;600;700&family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--surface:#fff;--s2:#F5F8FA;--navy:#142B49;--text:#26364d;--muted:#5d6f86;--accent:#20C6C3;--ink:#0e8f8d;--soft:rgba(32,198,195,.12);--line:#d6e1e9;
+--h:"Vazirmatn","Segoe UI",Tahoma,sans-serif;--b:"Noto Naskh Arabic","Vazirmatn",Tahoma,serif;--bs:1.12rem;--bl:2.05}
+:root[data-theme=dark]{--bg:#0b1727;--surface:#122640;--s2:#0f2037;--navy:#eaf3f8;--text:#c9d7e4;--muted:#93a6bb;--ink:#4fe0dd;--soft:rgba(32,198,195,.16);--line:#25415f}
+html[lang=en]{--h:"Source Serif 4",Georgia,serif;--b:"Source Serif 4",Georgia,serif;--bs:1.04rem;--bl:1.75}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--b);font-size:var(--bs);line-height:var(--bl);background:var(--bg);color:var(--text);transition:background .25s,color .25s;overflow-x:hidden}
+button,a{font-family:var(--h)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+#prog{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--accent);transform-origin:left;transform:scaleX(0);z-index:9}
+.bar{direction:ltr;max-width:880px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:calc(16px + env(safe-area-inset-top,0px)) clamp(16px,4vw,28px) 0}
+.grp{display:flex;gap:8px}
+.pill{font-size:.82rem;display:inline-flex;align-items:center;gap:7px;min-height:38px;padding:0 13px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--navy);cursor:pointer}
+.pill:hover{border-color:var(--accent)}
+.pill svg{width:15px;height:15px}
+.sw{width:32px;height:17px;border-radius:99px;background:var(--line);position:relative}
+.sw::after{content:"";position:absolute;top:2px;left:2px;width:13px;height:13px;border-radius:50%;background:#fff;transition:transform .2s}
+[aria-checked=true] .sw{background:var(--accent)}[aria-checked=true] .sw::after{transform:translateX(15px)}
+.mast{max-width:880px;margin:0 auto;padding:clamp(36px,7vw,72px) clamp(16px,4vw,28px) clamp(28px,5vw,48px);display:flex;align-items:center;justify-content:space-between;gap:clamp(20px,5vw,48px)}
+.mast h1{font-family:var(--h);color:var(--navy);font-weight:800;font-size:clamp(2rem,1.2rem + 4vw,3.4rem);line-height:1.25}
+.mast p{margin-top:10px;color:var(--muted);font-family:var(--h);font-size:clamp(.9rem,.85rem + .3vw,1.05rem)}
+.mast hr{margin-top:22px;width:64px;border:0;height:3px;background:var(--accent);border-radius:2px}
+.ph{flex:none;position:relative;width:clamp(104px,24vw,170px);aspect-ratio:4/5}
+.ph::before{content:"";position:absolute;inset:0;transform:translate(10px,10px);border:2px solid var(--accent);border-radius:14px}
+html[dir=rtl] .ph::before{transform:translate(-10px,10px)}
+.ph img{position:relative;width:100%;height:100%;object-fit:cover;object-position:50% 30%;border-radius:14px;display:block;background:var(--s2)}
+main{max-width:880px;margin:0 auto;padding:8px clamp(16px,4vw,28px) 64px;padding-inline-start:calc(clamp(16px,4vw,28px) + 34px)}
+#list{list-style:none;padding:0;display:grid;gap:14px}
+.card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:visible;transition:border-color .25s,box-shadow .25s}
+.card.open{border-color:var(--accent)}
+.card::before{content:"";position:absolute;top:27px;inset-inline-start:-34px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--line);transition:.3s}
+.card::after{content:"";position:absolute;top:43px;inset-inline-start:-27px;width:0;height:calc(100% - 29px);border-inline-start:2px dotted var(--line);transition:border-color .3s}
+.card:last-child::after{display:none}
+.card.lit::before{background:var(--accent);border-color:var(--accent)}
+.card.seg::after{border-inline-start:2px solid var(--accent)}
+.q{all:unset;box-sizing:border-box;width:100%;display:flex;align-items:flex-start;gap:12px;padding:18px clamp(14px,3vw,22px);cursor:pointer;color:var(--navy);font-family:var(--h);font-weight:700;font-size:clamp(.98rem,.92rem + .3vw,1.1rem);line-height:1.8}
+.q:focus-visible{outline:2px solid var(--accent);outline-offset:-3px;border-radius:14px}
+.n{flex:none;color:var(--ink);min-width:1.4em}
+.qt{flex:1;min-width:0}
+.chev{flex:none;width:18px;height:18px;margin-top:.5em;color:var(--accent);transition:transform .25s}
+.open .chev{transform:rotate(180deg)}
+.panel{display:grid;grid-template-rows:0fr;opacity:0;visibility:hidden;transition:grid-template-rows .3s ease,opacity .2s,visibility 0s .3s}
+.open .panel{grid-template-rows:1fr;opacity:1;visibility:visible;transition:grid-template-rows .3s ease,opacity .25s .05s,visibility 0s}
+.panel>div{overflow:hidden;min-height:0}
+.ans{padding:0 clamp(16px,3vw,26px) 22px;max-width:70ch;margin-inline:auto}
+.lead{font-family:var(--h);font-weight:500;color:var(--navy);background:var(--soft);border-inline-start:3px solid var(--accent);border-radius:4px 10px 10px 4px;padding:12px 16px;margin-bottom:1.1em;line-height:1.85;font-size:1rem}
+html[dir=rtl] .lead{border-radius:10px 4px 4px 10px}
+.ans p+p{margin-top:.9em}
+sup{font-family:var(--h);color:var(--ink);font-size:.7em;margin-inline-start:2px}
+.fn{margin-top:20px;padding-top:12px;border-top:1px solid var(--line);font-family:var(--h);font-size:.82rem;color:var(--muted);line-height:1.8}
+.fn a{color:var(--ink);text-underline-offset:3px;word-break:break-word}
+footer{border-top:1px solid var(--line);background:var(--s2);text-align:center;padding:26px 16px calc(26px + env(safe-area-inset-bottom,0px));font-family:var(--h);font-size:.85rem;color:var(--muted);line-height:1.9}
+footer b{color:var(--navy);font-weight:500}
+@media(max-width:520px){.mast{flex-direction:column-reverse;text-align:center;align-items:center}.mast hr{margin-inline:auto}.ph::before{transform:translate(8px,8px)!important}main{padding-inline-start:calc(16px + 26px)}.card::before{inset-inline-start:-26px}.card::after{inset-inline-start:-19px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{#prog,.bar,.card::before,.card::after,.chev{display:none!important}body{background:#fff;color:#000}.card{break-inside:avoid;border-color:#ccc}main{padding-inline-start:16px}.panel{grid-template-rows:1fr!important;opacity:1!important;visibility:visible!important}.ph::before{display:none}}
+</style>
+</head>
+<body>
+<div id="prog" aria-hidden="true"></div>
+<header class="bar">
+  <div class="grp">
+    <button class="pill" id="lang" type="button" aria-label="Change language">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 2.6 15.3 0 18M12 3c-2.6 2.7-2.6 15.3 0 18"/></svg>
+      <span id="langLabel">English</span></button>
+    <button class="pill" id="pdf" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>
+      <span id="pdfL">خروجی PDF</span></button>
+  </div>
+  <button class="pill" id="theme" type="button" role="switch" aria-checked="false" aria-label="Toggle dark mode">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    <span class="sw"></span>
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+  </button>
+</header>
+<section class="mast">
+  <div><h1 id="name">امید سالم</h1><p id="sub"></p><hr></div>
+  <div class="ph"><img src="profile.jpg" alt="Omid Salem" width="170" height="212"></div>
+</section>
+<main><ol id="list"></ol></main>
+<footer><b id="f1"></b><br><span id="f2"></span></footer>
+<script>
+const T={
+fa:{dir:"rtl",label:"English",name:"امید سالم",sub:"بازاریابی بین‌الملل | تکلیف میان‌ترم",title:"امید سالم | بازاریابی بین‌الملل",
+ sources:"منابع و مراجع",f1:"بازاریابی بین‌الملل – تکلیف میان‌ترم",f2:"تهیه‌شده توسط امید سالم",aTheme:"تغییر حالت تاریک",aLang:"تغییر زبان",pdf:"خروجی PDF",src:"منبع"},
+en:{dir:"ltr",label:"فارسی",name:"Omid Salem",sub:"International Marketing | Midterm Assignment",title:"Omid Salem | International Marketing",
+ sources:"Sources & references",f1:"International Marketing – Midterm Assignment",f2:"Prepared by Omid Salem",aTheme:"Toggle dark mode",aLang:"Change language",pdf:"Export PDF",src:"Source"}
+};
+const SRC=[
+ [{t:"Philip Kotler & Gary Armstrong, Principles of Marketing"}],
+ [{t:"World Bank, Beyond Economic Growth",u:"https://documents1.worldbank.org/curated/en/454041468780615049/pdf/2489402nd0edition0Beyond0economic0growth.pdf"}],
+ [{t:"European Central Bank",u:"https://www.ecb.europa.eu/press/key/date/2024/html/ecb.sp240212_1~07f799ef09.en.html"}],
+ [{t:"Cambridge University Press – Heckscher–Ohlin Model of Comparative Advantage",u:"https://www.cambridge.org/highereducation/books/an-introduction-to-international-economics/AC1590047C8BE7EF0A831CDC73519562/heckscherohlin-model-of-comparative-advantage/670EEC2EE9D45A84158FF44462E4BCD0"}],
+ [{t:"Gateway to Europe",u:"https://gateway-europe.com/our-approach/"}]
+];
+const Q={fa:[
+["از بین المان‌های مارکتینگ میکس (محصول، قیمت، مکان، ترفیع) کدام یک نسبت به بقیه تفاوت بسیاری داشته و جور بقیه المان‌ها را می‌کشد؟",
+["قیمت یکی از متفاوت‌ترین عناصر آمیخته بازاریابی است؛ زیرا برخلاف سه عنصر دیگر یعنی محصول، مکان و ترفیع که عمدتاً هزینه‌هایی را برای شرکت ایجاد می‌کنند، قیمت تنها عنصری است که مستقیماً درآمد ایجاد می‌کند. در واقع، درآمد حاصل از قیمت‌گذاری باید بتواند هزینه‌های تولید محصول، توزیع و فعالیت‌های تبلیغاتی را پوشش دهد و در نهایت سودآوری شرکت را تأمین کند. به همین دلیل قیمت از جایگاه اقتصادی متفاوتی نسبت به سایر عناصر برخوردار است. البته قیمت‌گذاری باید با کیفیت محصول، شرایط بازار هدف، قدرت خرید مشتریان و قیمت رقبا هماهنگ باشد؛ زیرا قیمت نامناسب می‌تواند حتی یک محصول باکیفیت را از رقابت خارج کند."]],
+["به نظر شما در اقتصاد، ارجحیت با رشد است یا توسعه؟ چرا؟",
+["به نظر من، در اقتصاد توسعه بر رشد ارجحیت دارد؛ زیرا رشد اقتصادی به افزایش کمّی تولید کالاها و خدمات در یک کشور اشاره می‌کند که معمولاً با افزایش تولید ناخالص داخلی (GDP) سنجیده می‌شود، در حالی که توسعه اقتصادی مفهومی گسترده‌تر دارد و علاوه بر افزایش تولید و درآمد، به بهبود کیفیت زندگی، کاهش فقر و نابرابری، ارتقای آموزش و بهداشت، پیشرفت فناوری و بهبود ساختارهای اقتصادی و اجتماعی توجه می‌کند.",
+"ممکن است کشوری در یک دوره زمانی رشد اقتصادی بالایی داشته باشد، اما این رشد به بهبود شرایط زندگی تمام اقشار جامعه منجر نشود. برای مثال، افزایش درآمدهای حاصل از صادرات منابع طبیعی می‌تواند تولید ناخالص داخلی یک کشور را افزایش دهد، اما اگر این درآمدها به‌درستی مدیریت نشوند و صرف ایجاد زیرساخت، آموزش، اشتغال پایدار و ارتقای بهره‌وری نشوند، نمی‌توان آن کشور را لزوماً توسعه‌یافته دانست. بنابراین، رشد اقتصادی را می‌توان یکی از ابزارهای دستیابی به توسعه دانست، نه هدف نهایی اقتصاد. توسعه‌ای که بر پایه رشد پایدار و توزیع مناسب منافع اقتصادی شکل بگیرد، می‌تواند رفاه بلندمدت جامعه را تضمین کند."]],
+["آیا به نظر شما در اقتصاد و مراودات تجاری، پول واحد مناسبی است؟ چرا؟",
+["به نظر من، استفاده از پول واحد در مراودات تجاری بین کشورها می‌تواند مزایای قابل‌توجهی داشته باشد، اما مناسب بودن آن به شرایط اقتصادی کشورهای استفاده‌کننده بستگی دارد. مهم‌ترین مزیت پول واحد، حذف هزینه‌های تبدیل ارز و کاهش ریسک ناشی از نوسانات نرخ ارز است. زمانی که دو کشور از یک واحد پولی استفاده می‌کنند، صادرکنندگان و واردکنندگان دیگر نگرانی کمتری درباره تغییرات نرخ ارز خواهند داشت و مقایسه قیمت کالاها و خدمات نیز آسان‌تر می‌شود. این موضوع می‌تواند تجارت، سرمایه‌گذاری و همکاری‌های اقتصادی را افزایش دهد.",
+"با این حال، پول واحد معایبی نیز دارد. مهم‌ترین مسئله این است که کشورهای عضو دیگر نمی‌توانند به‌صورت مستقل نرخ ارز و سیاست پولی خود را متناسب با شرایط اقتصادی‌شان تنظیم کنند. برای مثال، اگر یک کشور با رکود اقتصادی مواجه شود، امکان کاهش ارزش پول ملی برای افزایش رقابت‌پذیری صادرات یا اجرای سیاست پولی مستقل را نخواهد داشت. تجربه اتحادیه اروپا و استفاده از یورو نشان می‌دهد که پول واحد می‌تواند تجارت و یکپارچگی اقتصادی را تقویت کند، اما موفقیت آن به هماهنگی سیاست‌های اقتصادی، شباهت ساختارهای اقتصادی و توانایی کشورها برای مقابله با بحران‌های مشترک وابسته است. بنابراین، پول واحد زمانی انتخاب مناسبی است که کشورهای عضو از سطح قابل‌قبولی از هماهنگی و همگرایی اقتصادی برخوردار باشند."]],
+["اگر عوامل تولید در یک کشور دارای فقدان باشد، در بلندمدت در ارتباط با بحث تجارت بین‌الملل، ضعف آن بیشتر است یا حسن آن؟",
+["فقدان برخی عوامل تولید در یک کشور، در نگاه نخست می‌تواند یک ضعف اقتصادی به شمار برود؛ زیرا کمبود عواملی مانند نیروی کار متخصص، سرمایه، زمین حاصلخیز یا منابع طبیعی ممکن است هزینه تولید برخی کالاها را افزایش دهد و توان رقابتی کشور را کاهش دهد. با این حال، از دیدگاه تجارت بین‌الملل، این کمبود لزوماً یک نقطه‌ضعف دائمی نیست و حتی می‌تواند زمینه‌ساز ایجاد مزیت نسبی و تخصص‌گرایی اقتصادی شود.",
+"بر اساس نظریه هکشر–اوهلین، کشورها معمولاً کالاهایی را صادر می‌کنند که در تولید آن‌ها از عوامل تولید فراوان و نسبتاً ارزان خود استفاده بیشتری می‌کنند و کالاهایی را وارد می‌کنند که تولید آن‌ها به عوامل کمیاب و گران‌قیمت نیاز دارد. برای مثال، کشوری که منابع طبیعی فراوان اما سرمایه و فناوری محدودی دارد، ممکن است در صادرات مواد خام مزیت داشته باشد و در مقابل، ماشین‌آلات و محصولات فناورانه را وارد کند. بنابراین، تجارت بین‌الملل به کشورها اجازه می‌دهد تا بخشی از کمبودهای داخلی خود را از طریق واردات جبران کنند و منابع محدودشان را به فعالیت‌هایی اختصاص دهند که در آن‌ها کارآمدتر هستند.",
+"با این وجود، اگر یک کشور در بلندمدت تنها به واردات عوامل و کالاهای موردنیاز وابسته بماند و برای توسعه فناوری، سرمایه انسانی و ظرفیت تولید داخلی اقدامی نکند، این وابستگی می‌تواند به یک ضعف ساختاری تبدیل شود. در نتیجه، فقدان عوامل تولید در کوتاه‌مدت و به‌تنهایی یک محدودیت است، اما در بلندمدت می‌تواند با تکیه بر مزیت نسبی و تجارت بین‌الملل به فرصتی برای تخصص‌گرایی تبدیل شود؛ به شرط آنکه کشور بتواند وابستگی‌های راهبردی خود را مدیریت کند."]],
+["برنامه دروازه اروپا را بررسی کنید و هدف از آن چه بوده است؟",
+["برنامه دروازه اروپا (Gateway to Europe) طرحی برای تسهیل ورود و توسعه فعالیت شرکت‌های غیراروپایی در بازار اتحادیه اروپا است که توسط فدراسیون بین‌المللی پوشاک (IAF) توسعه داده شده است. هدف اصلی این برنامه، کمک به برندهای بزرگ و کسب‌وکارهای کوچک و متوسط، به‌ویژه در حوزه پوشاک، مد، ورزش و سبک زندگی، برای ورود موفق به بازار اروپا بوده است.",
+"ورود به بازار اروپا برای شرکت‌های خارجی صرفاً به معنای صادرات کالا نیست؛ بلکه این شرکت‌ها باید با قوانین گمرکی، مالیات بر ارزش افزوده، استانداردهای محصول، مقررات واردات، شیوه‌های توزیع و سلیقه مصرف‌کنندگان اروپایی آشنا باشند. برنامه دروازه اروپا با ایجاد شبکه‌ای از متخصصان و ارائه خدمات مشاوره‌ای، تلاش می‌کند این موانع را کاهش دهد. خدمات آن شامل مشاوره بازاریابی و فروش، مدیریت امور مالی و اعتباری، خدمات گمرکی و مالیاتی، لجستیک و حمل‌ونقل، انبارداری و تطبیق محصولات با مقررات بازار اروپا است.",
+"در واقع، هدف این برنامه تنها افزایش صادرات نیست، بلکه ایجاد مسیری مطمئن‌تر برای حضور مستمر و رقابت‌پذیری برندهای خارجی در بازار اروپا است. این برنامه با کاهش هزینه‌ها، صرفه‌جویی در زمان و تسهیل ارتباط شرکت‌ها با مشتریان و شرکای تجاری اروپایی، به فرایند بین‌المللی‌شدن کسب‌وکارها کمک می‌کند."]]
+],en:[
+["Among the elements of the marketing mix (product, price, place, promotion), which one differs most from the others and carries the weight of the rest?",
+["Price is one of the most distinctive elements of the marketing mix. Unlike the other three elements—product, place and promotion—which mainly create costs for the firm, price is the only element that directly generates revenue. The revenue earned through pricing must be able to cover the costs of producing the product, distributing it and running promotional activities, and ultimately secure the firm's profitability. For this reason, price holds a different economic position from the other elements. Pricing must, however, be consistent with product quality, target-market conditions, customers' purchasing power and competitors' prices, because an unsuitable price can push even a high-quality product out of the competition."]],
+["In your view, does economic growth or economic development take precedence? Why?",
+["In my view, development takes precedence over growth. Economic growth refers to the quantitative increase in the output of goods and services in a country, usually measured by the rise in gross domestic product (GDP). Economic development is a broader concept: beyond higher output and income, it concerns a better quality of life, reduced poverty and inequality, improved education and health, technological progress, and stronger economic and social structures.",
+"A country may record high economic growth over a period without that growth improving living conditions for all segments of society. For example, rising revenue from natural-resource exports can lift a country's GDP, but if that revenue is poorly managed and not spent on infrastructure, education, sustainable employment and productivity, the country cannot necessarily be considered developed. Economic growth can therefore be seen as one of the tools for achieving development, not as the ultimate goal of the economy. Development that rests on sustained growth and a fair distribution of economic benefits can secure society's long-term welfare."]],
+["In your view, is a single currency suitable for the economy and for trade? Why?",
+["In my view, using a single currency in trade between countries can bring considerable advantages, but whether it is suitable depends on the economic conditions of the countries that use it. Its main advantage is the removal of currency-conversion costs and the reduction of risk from exchange-rate fluctuations. When two countries use the same currency, exporters and importers worry less about exchange-rate changes, and comparing the prices of goods and services becomes easier. This can increase trade, investment and economic cooperation.",
+"A single currency also has drawbacks. The most important is that member countries can no longer set their exchange rate and monetary policy independently to suit their own economic conditions. For example, if a country falls into recession, it cannot devalue its national currency to make its exports more competitive or pursue an independent monetary policy. The experience of the European Union and the euro shows that a single currency can strengthen trade and economic integration, but its success depends on coordinated economic policies, similar economic structures and the ability of countries to cope with shared crises. A single currency is therefore a suitable choice when member countries have an acceptable level of economic coordination and convergence."]],
+["If a country lacks certain factors of production, in the long run is the weakness or the advantage greater with regard to international trade?",
+["At first glance, the lack of certain factors of production in a country can count as an economic weakness, because a shortage of factors such as skilled labor, capital, fertile land or natural resources may raise the cost of producing some goods and reduce the country's competitiveness. From the standpoint of international trade, however, this shortage is not necessarily a permanent weakness and can even give rise to comparative advantage and economic specialization.",
+"According to the Heckscher–Ohlin theory, countries generally export goods whose production makes more use of their abundant and relatively cheap factors, and import goods whose production requires scarce and expensive factors. For example, a country with abundant natural resources but limited capital and technology may have an advantage in exporting raw materials and, in return, import machinery and technological products. International trade thus allows countries to offset part of their domestic shortages through imports and to devote their limited resources to the activities in which they are most efficient.",
+"Nevertheless, if a country remains dependent in the long run on importing the factors and goods it needs and takes no action to develop technology, human capital and domestic production capacity, that dependence can become a structural weakness. In short, the lack of factors of production is, in the short term and by itself, a limitation, but in the long run it can become an opportunity for specialization based on comparative advantage and international trade—provided the country manages its strategic dependencies."]],
+["Examine the Gateway to Europe program. What was its purpose?",
+["The Gateway to Europe program is an initiative to facilitate the entry and expansion of non-European companies in the European Union market, developed by the International Apparel Federation (IAF). Its main purpose has been to help large brands and small and medium-sized businesses, especially in apparel, fashion, sports and lifestyle, to enter the European market successfully.",
+"For foreign companies, entering the European market means more than exporting goods: they must be familiar with customs rules, value-added tax, product standards, import regulations, distribution practices and the tastes of European consumers. By building a network of specialists and offering advisory services, the program tries to reduce these barriers. Its services include marketing and sales advice, finance and credit management, customs and tax services, logistics and transport, warehousing, and adapting products to European market regulations.",
+"In fact, the aim of the program is not only to increase exports but to create a more reliable path for foreign brands to maintain a lasting and competitive presence in the European market. By reducing costs, saving time and easing contact between companies and their European customers and business partners, the program supports the internationalization of businesses."]]
+]};
+const LEAD={fa:[
+"قیمت تنها عنصر آمیخته بازاریابی است که درآمد می‌سازد؛ سه عنصر دیگر هزینه‌ساز هستند.",
+"توسعه بر رشد ارجحیت دارد؛ رشد ابزار است و توسعه هدف.",
+"پول واحد مزیت‌های روشنی دارد، اما فقط میان اقتصادهای هماهنگ و همگرا انتخاب مناسبی است.",
+"فقدان عوامل تولید در کوتاه‌مدت محدودیت است، ولی در بلندمدت با تکیه بر مزیت نسبی می‌تواند به فرصت تبدیل شود.",
+"دروازه اروپا مسیری یک‌جا و کم‌هزینه‌تر برای ورود و ماندگاری برندهای خارجی در بازار اروپا فراهم می‌کند."],
+en:[
+"Price is the only element of the marketing mix that generates revenue; the other three create costs.",
+"Development takes precedence over growth: growth is a tool, development is the goal.",
+"A single currency has clear advantages, but it suits only economies that are coordinated and convergent.",
+"Lacking factors of production is a limit in the short run, but over time it can become an opportunity built on comparative advantage.",
+"Gateway to Europe offers foreign brands a single, lower-cost route into the European market and a way to stay there."]};
+
+const $=s=>document.querySelector(s),root=document.documentElement;
+let lang;try{lang=localStorage.getItem("lang")}catch(e){}lang=lang||"fa";
+const open=new Set([0]);
+const store=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+function route(){
+  const f=Math.max(-1,...open),cs=document.querySelectorAll(".card");
+  cs.forEach((c,i)=>{c.classList.toggle("lit",i<=f);c.classList.toggle("seg",i<f)});
+}
+function render(){
+  const t=T[lang],nf=n=>lang==="fa"?n.toLocaleString("fa-IR"):n;
+  root.lang=lang;root.dir=t.dir;document.title=t.title;
+  $("#langLabel").textContent=t.label;$("#lang").setAttribute("aria-label",t.aLang);
+  $("#theme").setAttribute("aria-label",t.aTheme);$("#pdfL").textContent=t.pdf;
+  $("#name").textContent=t.name;$("#sub").textContent=t.sub;
+  $("#f1").textContent=t.f1;$("#f2").textContent=t.f2;
+  $("#list").innerHTML=Q[lang].map((q,i)=>{
+    const o=open.has(i),s=SRC[i][0];
+    const link=s.u?`<a href="${s.u}" target="_blank" rel="noopener noreferrer">${s.t}</a>`:s.t;
+    return `<li class="card${o?" open":""}">
+      <h2><button class="q" id="q${i}" aria-expanded="${o}" aria-controls="p${i}" data-i="${i}">
+        <span class="n" aria-hidden="true">${nf(i+1)}.</span><span class="qt">${q[0]}</span>
+        <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </button></h2>
+      <div class="panel" id="p${i}" role="region" aria-labelledby="q${i}"><div><div class="ans">
+        <p class="lead">${LEAD[lang][i]}<sup>${nf(1)}</sup></p>
+        ${q[1].map(p=>`<p>${p}</p>`).join("")}
+        <p class="fn"><sup>${nf(1)}</sup> ${link}</p>
+      </div></div></div></li>`}).join("");
+  route();
+}
+$("#list").addEventListener("click",e=>{
+  const b=e.target.closest(".q");if(!b)return;
+  const i=+b.dataset.i,c=b.closest(".card"),o=!c.classList.contains("open");
+  c.classList.toggle("open",o);b.setAttribute("aria-expanded",o);
+  o?open.add(i):open.delete(i);route();
+});
+$("#lang").onclick=()=>{lang=lang==="fa"?"en":"fa";store("lang",lang);render()};
+$("#pdf").onclick=()=>window.print();
+function setTheme(m){root.dataset.theme=m;$("#theme").setAttribute("aria-checked",m==="dark");store("theme",m)}
+$("#theme").onclick=()=>setTheme(root.dataset.theme==="dark"?"light":"dark");
+let sv=null;try{sv=localStorage.getItem("theme")}catch(e){}
+setTheme(sv||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"));
+addEventListener("scroll",()=>{const h=root.scrollHeight-innerHeight;$("#prog").style.transform=`scaleX(${h>0?scrollY/h:0})`},{passive:true});
+render();
+
+</script>
+</body>
+</html>
